@@ -1,0 +1,21 @@
+name: Greeting
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Greeting
+        run: echo "Hello from my-portfolio!"
+      - name: List files
+        run: ls -la
+      - name: Check HTML
+        run: |
+          npm ci
+          npm run check
