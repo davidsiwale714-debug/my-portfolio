@@ -1,0 +1,12 @@
+version: 2
+updates:
+  # npm packages from package.json
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+  # Actions used in the workflows
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
